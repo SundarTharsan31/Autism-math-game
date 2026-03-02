@@ -9,6 +9,9 @@ import LearningBasics from "./components/LearningBasics";
 import MemoryGame from "./components/MemoryGame";
 import Dashboard from "./components/Dashboard";
 
+/* ✅ NEW IMPORT */
+import TimeSenseHome from "./components/timesense/TimeSenseHome";
+
 function App() {
   return (
     <Router>
@@ -22,6 +25,9 @@ function App() {
         <Route path="/learning/:type" element={<LearningBasics />} />
         <Route path="/memory" element={<MemoryGame />} />
         <Route path="/dashboard" element={<Dashboard />} />
+
+        {/* ✅ NEW ROUTE */}
+        <Route path="/timesense" element={<TimeSenseHome />} />
       </Routes>
     </Router>
   );

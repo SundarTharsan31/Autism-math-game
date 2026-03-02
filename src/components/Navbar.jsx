@@ -9,10 +9,14 @@ export default function Navbar() {
         <Link to="/">Home</Link>
         <Link to="/operations">Play Game</Link>
         <Link to="/memory">Memory Game</Link>
+
+        {/* ✅ NEW ADDED */}
+        <Link to="/timesense">Time Sense</Link>
+
         <Link to="/dashboard">Dashboard</Link>
         <Link to="/about">About</Link>
         <a
-          href="https://github.com/YOUR_GITHUB_REPO"
+          href="https://github.com/SundarTharsan31/Autism-math-game.git"
           target="_blank"
           rel="noreferrer"
           className="btn"
